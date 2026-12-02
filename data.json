@@ -2,7 +2,7 @@
   "meta": {
     "siteName": "PitchMap PNW",
     "tagline": "The PNW startup pitch competition directory",
-    "lastUpdated": "2026-11-25",
+    "lastUpdated": "2026-12-02",
     "maintainer": "Leila Kaneda",
     "githubHandle": "lkaneda"
   },
@@ -25,10 +25,10 @@
       "events": [
         {
           "name": "Demolicious Monthly Pitch",
-          "status": "accepting",
+          "status": "scheduled",
           "description": "Portland's monthly pitch event reintroduced in 2024 by UpStart Collective. Founders get 3 minutes to pitch, audience votes for the winner. Monthly champion advances to an annual Championship Showdown.",
           "url": "https://www.pitchatdemolicious.com",
-          "eventUrl": "https://forms.gle/TKvxFS2taT7NtRZb8",
+          "eventUrl": "https://www.etix.com/ticket/p/31863486/demoliciouschampion-of-champions-portland-mcmenamins-mission-theater",
           "notes": "2026 is the final year of the monthly format. Final monthly event: November 19, 5pm at UpStart Collective (Big Pink). 2026 Champion of Champions: December 3 at Mission Theater, Portland — monthly winners face off for a belt and non-dilutive prize money (tickets on sale via etix). Starting January 2027 Demolicious becomes an annual event rather than monthly. RSVP via Luma; sign up to pitch through their website.",
           "prizeType": "cash"
         }
@@ -70,8 +70,7 @@
           "url": "https://www.tieoregon.org/pitch-club",
           "eventUrl": "https://events.tie.org/Oregon/PitchClub_November2026",
           "notes": "Ongoing monthly program. Next event: December 2, 2026. Requires TiE Oregon membership. Contact Kari.Naone@oregon.tie.org or register through the TiE Oregon events page.",
-          "prizeType": "none",
-          "internalTags": ["updated"]
+          "prizeType": "none"
         },
         {
           "name": "TiE Women Global Pitch Competition",
@@ -101,7 +100,6 @@
           "eventUrl": null,
           "notes": "2026 Final Pitch Day was scheduled for November 20, 2026 at Austin Hall, Oregon State University, Corvallis, OR (date has passed; results not verified). Monitor for the next cycle.",
           "prizeType": ["investment", "in-kind"],
-          "internalTags": ["updated"],
           "counties": [
             "Benton County"
           ]
@@ -354,12 +352,13 @@
       "events": [
         {
           "name": "Founders Live Portland",
-          "status": "monitor",
+          "status": "inactive",
           "description": "Monthly happy-hour pitch competition where 5 founders each give a 99-second pitch followed by 4 minutes of audience Q&A. Audience votes determine the winner.",
           "url": "https://www.founderslive.com/",
           "eventUrl": null,
-          "notes": "Last event June 25, 2026 at White Owl Social Club, Portland. No upcoming Portland events currently listed. Monitor founderslive.com for next Portland date. Apply to pitch at founderslive.com/pitch.",
-          "prizeType": "in-kind"
+          "notes": "Last event June 25, 2026 at White Owl Social Club, Portland. No upcoming Portland events currently listed. Check founderslive.com for a return. Apply to pitch at founderslive.com/pitch.",
+          "prizeType": "in-kind",
+          "internalTags": ["updated"]
         }
       ]
     },
@@ -383,10 +382,11 @@
           "name": "Founders Live Seattle",
           "status": "accepting",
           "description": "Monthly happy-hour pitch competition where 5 founders each give a 99-second pitch followed by audience Q&A. Audience votes determine the winner. Seattle is the birthplace of Founders Live.",
-          "url": "https://www.founderslive.com/events-list/athletes-2026-12",
+          "url": "https://www.founderslive.com/events-list/seattle-2027-01",
           "eventUrl": "https://www.founderslive.com/pitch",
-          "notes": "Next event: Founders Live Athletes Big Bash, Tuesday, December 1, 2026, 5–10 PM at The Showbox, 1426 1st Avenue, Seattle — part of Sports Venture Week with Venture Black, WTIA, and Gametime Hero. Pitching founders TBA. Apply to pitch at founderslive.com/pitch.",
-          "prizeType": "in-kind"
+          "notes": "Next event: Founders Live Seattle, January 28, 2027 (details at founderslive.com). Apply to pitch at founderslive.com/pitch. (Athletes Big Bash completed December 1, 2026 at The Showbox.)",
+          "prizeType": "in-kind",
+          "internalTags": ["updated"]
         }
       ]
     },
