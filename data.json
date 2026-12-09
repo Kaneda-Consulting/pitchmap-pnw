@@ -2,7 +2,7 @@
   "meta": {
     "siteName": "PitchMap PNW",
     "tagline": "The PNW startup pitch competition directory",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-09",
     "maintainer": "Leila Kaneda",
     "githubHandle": "lkaneda"
   },
@@ -25,12 +25,13 @@
       "events": [
         {
           "name": "Demolicious Monthly Pitch",
-          "status": "scheduled",
+          "status": "monitor",
           "description": "Portland's monthly pitch event reintroduced in 2024 by UpStart Collective. Founders get 3 minutes to pitch, audience votes for the winner. Monthly champion advances to an annual Championship Showdown.",
           "url": "https://www.pitchatdemolicious.com",
-          "eventUrl": "https://www.etix.com/ticket/p/31863486/demoliciouschampion-of-champions-portland-mcmenamins-mission-theater",
-          "notes": "2026 is the final year of the monthly format. Final monthly event: November 19, 5pm at UpStart Collective (Big Pink). 2026 Champion of Champions: December 3 at Mission Theater, Portland — monthly winners face off for a belt and non-dilutive prize money (tickets on sale via etix). Starting January 2027 Demolicious becomes an annual event rather than monthly. RSVP via Luma; sign up to pitch through their website.",
-          "prizeType": "cash"
+          "eventUrl": null,
+          "notes": "Monthly format has ended (final monthly event November 19, 2026; 2026 Champion of Champions held December 3 at Mission Theater, Portland). Website now says Demolicious will return during special events such as 2027 Oregon Startup Week — sign-ups coming soon, no date announced. Monitor pitchatdemolicious.com for the next event.",
+          "prizeType": "cash",
+          "internalTags": ["updated"]
         }
       ]
     },
@@ -65,12 +66,13 @@
         },
         {
           "name": "TiE Pitch Club",
-          "status": "scheduled",
+          "status": "monitor",
           "description": "Monthly mock investor meeting where entrepreneurs present pitches and receive real-time feedback from TiE Oregon angel investors. Includes Q&A sessions with experienced investors, written peer and investor feedback, and a digital copy of your pitch. Focused on skill-building and refining pitches — no competition prize.",
           "url": "https://www.tieoregon.org/pitch-club",
-          "eventUrl": "https://events.tie.org/Oregon/PitchClub_November2026",
-          "notes": "Ongoing monthly program. Next event: December 2, 2026. Requires TiE Oregon membership. Contact Kari.Naone@oregon.tie.org or register through the TiE Oregon events page.",
-          "prizeType": "none"
+          "eventUrl": null,
+          "notes": "Monthly program; last event December 2, 2026. No upcoming Pitch Club session posted yet. Requires TiE Oregon membership. Contact Kari.Naone@oregon.tie.org or check the TiE Oregon events page for the next date.",
+          "prizeType": "none",
+          "internalTags": ["updated"]
         },
         {
           "name": "TiE Women Global Pitch Competition",
@@ -357,8 +359,7 @@
           "url": "https://www.founderslive.com/",
           "eventUrl": null,
           "notes": "Last event June 25, 2026 at White Owl Social Club, Portland. No upcoming Portland events currently listed. Check founderslive.com for a return. Apply to pitch at founderslive.com/pitch.",
-          "prizeType": "in-kind",
-          "internalTags": ["updated"]
+          "prizeType": "in-kind"
         }
       ]
     },
@@ -385,8 +386,7 @@
           "url": "https://www.founderslive.com/events-list/seattle-2027-01",
           "eventUrl": "https://www.founderslive.com/pitch",
           "notes": "Next event: Founders Live Seattle, January 28, 2027 (details at founderslive.com). Apply to pitch at founderslive.com/pitch. (Athletes Big Bash completed December 1, 2026 at The Showbox.)",
-          "prizeType": "in-kind",
-          "internalTags": ["updated"]
+          "prizeType": "in-kind"
         }
       ]
     },
@@ -441,12 +441,13 @@
       "events": [
         {
           "name": "Beaverton Startup Challenge",
-          "status": "monitor",
+          "status": "accepting",
           "description": "Annual funding competition operated by the Oregon Startup Center in partnership with the City of Beaverton and the Westside Startup Fund. Open to scalable startups across tech, consumer products, manufacturing, bio/life sciences, and cleantech. Winners receive a SAFE note investment (historically ~$20k), 6 months of mentorship, and a Demo Day showcase.",
-          "url": "https://www.oregonstartupcenter.org/beaverton-startup-challenge",
-          "eventUrl": null,
-          "notes": "2025 Demo Day completed May 13 at the Patricia Reser Center for the Arts. Applications typically open Q1 annually. Monitor for 2027 cycle.",
+          "url": "https://www.oregonstartupcenter.org/oregon-startup-challenge",
+          "eventUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdpTd8LJ0yFPjcvjJCCsHNjgpo0YzeHY3JL9Xpj5Se23TxAUQ/viewform",
+          "notes": "Now branded the Oregon Startup Challenge (partners: City of Beaverton, Washington County, Westside Startup Fund). 2027 applications open — deadline February 28, 2027. Open to for-profit incorporated companies from concept to under $500k early revenue; C-level team must attend monthly programs at OSC in Beaverton for 6 months and keep a Beaverton-area office for 1 year. Demo Day date not yet announced.",
           "prizeType": ["investment", "in-kind"],
+          "internalTags": ["updated"],
           "counties": [
             "Washington County"
           ]
