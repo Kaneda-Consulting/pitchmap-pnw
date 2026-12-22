@@ -2,7 +2,7 @@
   "meta": {
     "siteName": "PitchMap PNW",
     "tagline": "The PNW startup pitch competition directory",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-22",
     "maintainer": "Leila Kaneda",
     "githubHandle": "lkaneda"
   },
@@ -80,7 +80,6 @@
           "eventUrl": null,
           "notes": "2026 cycle completed: TiE Oregon Regional Pitch Competition held August 12, 2026; Grand Finale held December 14–15, 2026 at TiE Global Summit in Indore, India. Over $100,000 in equity-free prizes. Monitor for the 2027 cycle (2026 applications closed June 30).",
           "prizeType": "cash",
-          "internalTags": ["updated"],
           "serves": "Pacific Northwest (with global competition)"
         },
         {
@@ -134,8 +133,7 @@
           "url": "https://oen.app.neoncrm.com/nx/portal/event-detail?event=797",
           "eventUrl": null,
           "notes": "Runs monthly. December session held Tuesday, December 15, 2026; next session not yet posted on the OEN events calendar. Check the OEN events calendar for future sessions.",
-          "prizeType": "none",
-          "internalTags": ["updated"]
+          "prizeType": "none"
         },
         {
           "name": "Angel Oregon Technology",
@@ -332,8 +330,7 @@
           "url": "https://oregonstartupweek.com/",
           "eventUrl": "https://oregonstartupweek.com/",
           "notes": "Rebranded from Portland Startup Week to Oregon Startup Week; portlandstartupweek.com now redirects to oregonstartupweek.com. 2027 dates announced: May 10–15, 2027 at Big Pink, Portland. Session submissions are open now. (2026 event completed May 11–16.)",
-          "prizeType": "cash",
-          "internalTags": ["updated"]
+          "prizeType": "cash"
         }
       ]
     },
@@ -446,9 +443,8 @@
           "description": "Annual funding competition operated by the Oregon Startup Center in partnership with the City of Beaverton and the Westside Startup Fund. Open to scalable startups across tech, consumer products, manufacturing, bio/life sciences, and cleantech. Winners receive a SAFE note investment (historically ~$20k), 6 months of mentorship, and a Demo Day showcase.",
           "url": "https://www.oregonstartupcenter.org/oregon-startup-challenge",
           "eventUrl": null,
-          "notes": "Now branded the Oregon Startup Challenge (partners: City of Beaverton, Washington County, Westside Startup Fund). Website says applications are opening soon; no open application window or deadline confirmed. 2027 Startup Challenge overview sessions: virtual on Thursday, December 17, 2026 at 2 PM (https://www.eventbrite.com/e/2027-startup-challenge-overview-tickets-2005727266246); in person on Thursday, January 7, 2027, 2–3 PM at 12725 SW Millikan Way, Suite 300, Beaverton, OR — reserve a spot at https://www.eventbrite.com/e/2027-startup-challenge-overview-session-2-tickets-2005730467822. Open to for-profit incorporated companies from concept to under $500k early revenue; C-level team must attend monthly programs at OSC in Beaverton for 6 months and keep a Beaverton-area office for 1 year. Monitor for the 2027 cycle.",
+          "notes": "Now branded the Oregon Startup Challenge (partners: City of Beaverton, Washington County, Westside Startup Fund). Website says applications are opening soon; no open application window or deadline confirmed. 2027 Startup Challenge overview session: in person on Thursday, January 7, 2027, 2–3 PM at 12725 SW Millikan Way, Suite 300, Beaverton, OR — reserve a spot at https://www.eventbrite.com/e/2027-startup-challenge-overview-session-2-tickets-2005730467822. Open to for-profit incorporated companies from concept to under $500k early revenue; C-level team must attend monthly programs at OSC in Beaverton for 6 months and keep a Beaverton-area office for 1 year. Monitor for the 2027 cycle.",
           "prizeType": ["investment", "in-kind"],
-          "internalTags": ["updated"],
           "counties": [
             "Washington County"
           ]
@@ -557,8 +553,9 @@
           "description": "One of the Pacific Northwest's premier collegiate startup competitions, open to students at accredited colleges across the Cascadia Corridor (WA, OR, ID, BC, AK). Teams develop business plans and pitch to investors across multiple elimination rounds.",
           "url": "https://foster.uw.edu/centers/buerk-ctr-entrepreneurship/entrepreneurship-competitions/dempsey-startup-competition/",
           "eventUrl": "https://foster.uw.edu/centers/buerk-ctr-entrepreneurship/entrepreneurship-competitions/dempsey-startup-competition/",
-          "notes": "2026 competition rounds completed through May 21, 2026. 2027 cycle announced: application site opens late February, due April 5 by 11:59pm. Screening Round April 8–13. Investment Round May 6. Sweet Sixteen & Final Round May 27, 2027.",
-          "prizeType": "cash"
+          "notes": "2026 competition rounds completed through May 21, 2026. 2027 cycle announced: application site opens late February, due April 5 by 11:59pm. Screening Round April 8–13 (Investment Round teams announced April 13). Investment Round May 6. Sweet Sixteen May 19. Final Round & Awards May 27, 2027.",
+          "prizeType": "cash",
+          "internalTags": ["updated"]
         }
       ]
     },
@@ -679,7 +676,6 @@
           "eventUrl": "https://scdcinc.org/contact/apply-to-pitch-at-pitch-night/",
           "notes": "4th Coos County Pitch Night: January 22, 2027 at the Back Alley Pub at North Bend Lanes, North Bend, OR. Applications closed December 13, 2026 at 11:59pm. Pitch Prep Webinar December 21, 2026; Pitch Night practice January 18, 2027. (2026 Curry County Pitch Night completed June 12 at Mr. Ed's, Port Orford.)",
           "prizeType": ["cash", "in-kind"],
-          "internalTags": ["updated"],
           "counties": [
             "Coos County",
             "Curry County",
