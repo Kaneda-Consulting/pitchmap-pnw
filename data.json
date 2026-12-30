@@ -2,7 +2,7 @@
   "meta": {
     "siteName": "PitchMap PNW",
     "tagline": "The PNW startup pitch competition directory",
-    "lastUpdated": "2026-12-22",
+    "lastUpdated": "2026-12-30",
     "maintainer": "Leila Kaneda",
     "githubHandle": "lkaneda"
   },
@@ -137,32 +137,35 @@
         },
         {
           "name": "Angel Oregon Technology",
-          "status": "scheduled",
+          "status": "accepting",
           "description": "5-week intensive program for early-stage technology founders culminating in a live Pitch Day in front of active investors.",
           "url": "https://www.oen.org/programs/angel-oregon/technology/",
-          "eventUrl": "https://www.oen.org/programs/angel-oregon/technology/",
-          "notes": "2027 cohort dates announced: Cohort 1 runs March 9 – March 31, 2027; Cohort 2 runs September 28 – October 20, 2027. Registration not yet open. 2026 Cohort 2 Pitch Day completed October 20, 2026; investment decisions announced August 2027.",
+          "eventUrl": "https://oen.app.neoncrm.com/nx/portal/event-detail?event=822",
+          "notes": "Registration is open for 2027 Cohort 1, which runs March 9 – March 31, 2027 ($150 OEN members, $200 non-members). Cohort 2 runs September 28 – October 20, 2027. 2026 Cohort 2 Pitch Day completed October 20, 2026; investment decisions announced August 2027.",
           "prizeType": "investment",
+          "internalTags": ["updated"],
           "accelerator": true
         },
         {
           "name": "Angel Oregon CPG",
-          "status": "scheduled",
+          "status": "accepting",
           "description": "5-week capital and funding literacy program for early-stage consumer packaged goods founders (food, beverage, personal care, wellness, lifestyle, and pet products) in Oregon and SW Washington. Virtual curriculum covers funding strategies, valuations, cap tables, and due diligence, culminating in a live Pitch Day in front of investors and community partners.",
           "url": "https://www.oen.org/programs/angel-oregon/angel-oregon-consumer-packaged-goods/",
-          "eventUrl": "https://www.oen.org/programs/angel-oregon/angel-oregon-consumer-packaged-goods/",
-          "notes": "2027 cohort dates announced: Cohort 1 runs March 2 – March 30, 2027; Cohort 2 runs September 21 – October 19, 2027. Registration not yet open. 2026 Cohort 2 Pitch Day completed October 21, 2026; investment finalized and announced June 2027.",
+          "eventUrl": "https://oen.app.neoncrm.com/nx/portal/event-detail?event=833",
+          "notes": "Registration is open for 2027 Cohort 1, which runs March 2 – March 30, 2027 ($150 OEN members, $200 non-members). Cohort 2 runs September 21 – October 19, 2027. 2026 Cohort 2 Pitch Day completed October 21, 2026; investment finalized and announced June 2027.",
           "prizeType": "investment",
+          "internalTags": ["updated"],
           "accelerator": true
         },
         {
           "name": "Angel Oregon BIO",
-          "status": "scheduled",
+          "status": "accepting",
           "description": "5-week intensive program for early-stage life science and bioscience founders culminating in a live Pitch Day in front of active investors. Investment presented at the annual AOBIO Investment Mixer in December.",
           "url": "https://www.oen.org/programs/angel-oregon/angel-oregon-life-bioscience/",
-          "eventUrl": "https://www.oen.org/programs/angel-oregon/angel-oregon-life-bioscience/",
-          "notes": "2027 cohort dates announced: Cohort 1 runs March 16 – April 1, 2027; Cohort 2 runs October 5 – October 21, 2027. Registration not yet open. 2026 Cohort 2 Pitch Day completed October 22, 2026; 2026 investment announced at the AOBIO Investment Mixer, December 7, 2026, 4–7 PM at Mission Theater, Portland.",
+          "eventUrl": "https://oen.app.neoncrm.com/nx/portal/event-detail?event=828",
+          "notes": "Registration is open for 2027 Cohort 1, which runs March 16 – April 1, 2027 ($150 OEN members, $200 non-members). Cohort 2 runs October 5 – October 21, 2027. 2026 Cohort 2 Pitch Day completed October 22, 2026; 2026 investment announced at the AOBIO Investment Mixer, December 7, 2026, 4–7 PM at Mission Theater, Portland.",
           "prizeType": "investment",
+          "internalTags": ["updated"],
           "accelerator": true
         },
         {
@@ -443,7 +446,7 @@
           "description": "Annual funding competition operated by the Oregon Startup Center in partnership with the City of Beaverton and the Westside Startup Fund. Open to scalable startups across tech, consumer products, manufacturing, bio/life sciences, and cleantech. Winners receive a SAFE note investment (historically ~$20k), 6 months of mentorship, and a Demo Day showcase.",
           "url": "https://www.oregonstartupcenter.org/oregon-startup-challenge",
           "eventUrl": null,
-          "notes": "Now branded the Oregon Startup Challenge (partners: City of Beaverton, Washington County, Westside Startup Fund). Website says applications are opening soon; no open application window or deadline confirmed. 2027 Startup Challenge overview session: in person on Thursday, January 7, 2027, 2–3 PM at 12725 SW Millikan Way, Suite 300, Beaverton, OR — reserve a spot at https://www.eventbrite.com/e/2027-startup-challenge-overview-session-2-tickets-2005730467822. Open to for-profit incorporated companies from concept to under $500k early revenue; C-level team must attend monthly programs at OSC in Beaverton for 6 months and keep a Beaverton-area office for 1 year. Monitor for the 2027 cycle.",
+          "notes": "Now branded the Oregon Startup Challenge (partners: City of Beaverton, Washington County, Westside Startup Fund). Website says applications are opening soon; no open application window or deadline confirmed. 2027 Startup Challenge overview session (covers the 2027 application process): in person on Thursday, January 7, 2027, 2–3 PM at 12725 SW Millikan Way, Suite 300, Beaverton, OR — reserve a spot at https://www.eventbrite.com/e/2027-startup-challenge-overview-session-2-tickets-2005730467822. Open to for-profit incorporated companies from concept to under $500k early revenue; C-level team must attend monthly programs at OSC in Beaverton for 6 months and keep a Beaverton-area office for 1 year. Monitor for the 2027 cycle.",
           "prizeType": ["investment", "in-kind"],
           "counties": [
             "Washington County"
@@ -553,9 +556,8 @@
           "description": "One of the Pacific Northwest's premier collegiate startup competitions, open to students at accredited colleges across the Cascadia Corridor (WA, OR, ID, BC, AK). Teams develop business plans and pitch to investors across multiple elimination rounds.",
           "url": "https://foster.uw.edu/centers/buerk-ctr-entrepreneurship/entrepreneurship-competitions/dempsey-startup-competition/",
           "eventUrl": "https://foster.uw.edu/centers/buerk-ctr-entrepreneurship/entrepreneurship-competitions/dempsey-startup-competition/",
-          "notes": "2026 competition rounds completed through May 21, 2026. 2027 cycle announced: application site opens late February, due April 5 by 11:59pm. Screening Round April 8–13 (Investment Round teams announced April 13). Investment Round May 6. Sweet Sixteen May 19. Final Round & Awards May 27, 2027.",
-          "prizeType": "cash",
-          "internalTags": ["updated"]
+          "notes": "2026 competition rounds completed through May 21, 2026. 2027 cycle announced: application site opens late February, due April 5 by 11:59pm. Screening Round April 8–13 (Investment Round teams announced April 13). Investment Round May 6. Coaching Round May 19. Sweet Sixteen and Final Round & Awards May 27, 2027.",
+          "prizeType": "cash"
         }
       ]
     },
@@ -581,7 +583,7 @@
           "description": "Annual pitch competition for women entrepreneurs in Washington, Alaska, and Northern Idaho. Focused on helping women-led businesses secure loan financing. Finalists pitch directly to bank and financial institution loan officers.",
           "url": "https://www.score.org/wa/greater-seattle/2026-womens-pitch-contest/",
           "eventUrl": null,
-          "notes": "2026 competition concluded. Winners announced April 2, 2026. Recognition event May 6, 2026 at Washington Small Business Awards Gala. Contest currently closed (confirmed November 2026). Monitor for the next cycle.",
+          "notes": "2026 competition concluded. Winners announced April 2, 2026. Recognition event May 6, 2026 at Washington Small Business Awards Gala. Contest currently closed (confirmed December 2026). Monitor for the next cycle.",
           "prizeType": ["loan", "in-kind"],
           "serves": "Washington, Alaska & Northern Idaho"
         },
@@ -591,7 +593,7 @@
           "description": "Annual pitch competition for Washington-based tech entrepreneurs at any stage. Participants work with SCORE mentors to develop pitch decks, then compete in front of judges for cash prizes and mentorship.",
           "url": "https://www.score.org/wa/greater-seattle/tech-entrepreneurs-pitch-contest/",
           "eventUrl": null,
-          "notes": "Applications closed May 30, 2026. Contest event: September 16, 2026. Monitor for 2027 cycle.",
+          "notes": "Applications closed May 30, 2026. Contest event: September 16, 2026. Contest currently closed (confirmed December 2026). Monitor for 2027 cycle.",
           "prizeType": "in-kind",
           "serves": "Washington (Statewide)"
         }
